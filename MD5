@@ -1,0 +1,13 @@
+9faa3f04e4152a02b7ca05acdb47e48d *DESCRIPTION
+90a892bd4851eeefc0b374167eb2ec7b *NAMESPACE
+bceec0e249db25734224598a7dc725c5 *NEWS.md
+add2f3901b265717fad717aa07ed28f5 *R/power_blme.R
+43880b7b45f0ab98b154954cf22ab57e *R/power_glmmTMB.R
+a215dca4df71a80f4975749226440370 *R/zzz.R
+e246b2401581cc94483a2b0cf302e935 *README.md
+c39d20c3ab21b9c67cc0bfbeec6e3234 *man/power_blme.Rd
+5b86f4d8fca0dcb112f678e0b58a94fb *man/power_glmmTMB.Rd
+0d41088a7dc1ab4053ea1abee2f310ca *tests/testthat.R
+225e3812b897786befc574f805c96dc2 *tests/testthat/test-foo.R
+3e0f1690b3332ded63c412d26cc76e90 *tests/testthat/test-power_blme.R
+d48966d299c10e4e85e8d84620dd2439 *tests/testthat/test-power_glmmTMB.R
